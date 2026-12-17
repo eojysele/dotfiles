@@ -1,0 +1,22 @@
+set termguicolors
+set background=dark
+colorscheme catppuccin_frappe
+
+set tabstop=4
+set shiftwidth=4
+set softtabstop=4
+set expandtab
+set autoindent
+set smartindent
+syntax on
+
+set relativenumber
+set scrolloff=5
+
+set incsearch
+set hlsearch
+set ignorecase
+set smartcase
+
+set mouse=a
+set clipboard=unnamed,unnamedplus
